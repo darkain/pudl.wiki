@@ -8,18 +8,20 @@ PUDL stands for "_PHP Universal Database Library_" and can simply be described a
 ## Getting Started
 
 ### Creating an instance of the initial PUDL object
-* pudl - The core shared API
-* pudlMySql - Legacy MySQL
-* pudlMySqli - Modern MySQL, MariaDB, and Percona
-* pudlGalera - MySqli interface extended with Galera multi-master clustering
-* pudlMsSql - Microsoft SQL Server
-* pudlPgSql - PostgreSQL
-* pudlSqlite - Local Sqlite file
-* pudlOdbc - Open Database Connectivity
-* pudlShell - API accessed via piped connections on a local shell
-* pudlWeb - API accessed via HTTP(s) 
-* pudlPdo - PHP's built in PDO
-* pudlNull - Think /dev/null, no connection made, all API return default value
+Class		| Information
+------------|--------
+pudl		| The core shared API
+pudlMySql	| Legacy MySQL
+pudlMySqli	| Modern MySQL, MariaDB, and Percona
+pudlGalera	| MySqli interface extended with Galera multi-master clustering
+pudlMsSql	| Microsoft SQL Server
+pudlPgSql	| PostgreSQL
+pudlSqlite	| Local Sqlite file
+pudlOdbc	| Open Database Connectivity
+pudlShell	| API accessed via piped connections on a local shell
+pudlWeb		| API accessed via HTTP(s) 
+pudlPdo		| PHP's built in PDO
+pudlNull	| Think /dev/null, no connection made, all API return default value
 
 ### Basic Queries
 
