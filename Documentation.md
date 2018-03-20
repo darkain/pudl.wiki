@@ -46,6 +46,6 @@ pudlNull	| Think /dev/null, no connection made, all API return default value
 * pudlExportExcel
 
 ## Object-Relational Mapping (ORM)
-* pudlObject - a basic object that acts like a PHP Array
+* [pudlObject](https://github.com/darkain/pudl/wiki/pudlObject) - a basic object that acts like a PHP Array
 * pudlOrm - a hybrid between pudlObject and the main PUDL interface
 * pudlCollection - a collection of pudlOrm objects
