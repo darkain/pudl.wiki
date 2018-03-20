@@ -8,7 +8,7 @@
 
 ### Implements
 * [ArrayAccess](http://php.net/manual/en/class.arrayaccess.php)
-* pudlData
+* [pudlData](https://github.com/darkain/pudl/wiki/pudlData)
 
 ### Extended By
 * pudlCollection
