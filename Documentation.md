@@ -36,7 +36,6 @@ pudlNull	| Think /dev/null, no connection made, all API return default value
 
 ### Constants
 * PUDL_ main PUDL constants
-* PUDL_X_ constants used for exceptions
 * GALERA_ constants used for Galera cluster status
 
 ### Importing / Exporting
